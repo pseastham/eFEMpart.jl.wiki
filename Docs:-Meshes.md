@@ -1,5 +1,3 @@
-This is where we will document the mesh generation/loading. 
-
 ## Note on `Mesh` and `FluidMesh` eFEM objects
 
 ## Generating meshes in native Julia

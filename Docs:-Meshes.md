@@ -1,12 +1,12 @@
-## Note on `Mesh` and `FluidMesh` eFEM objects
+eFEMpart uses meshes with quadrilateral elements of 1st (4 nodes per element) or 2nd order (9 nodes per element).
 
 ## Generating meshes in native Julia
 
-Right now only rectangular domains can be generated using eFEM; circular domains are interesting and should be available in the future. To generate a mesh, simply type
+Right now only rectangular domains can be generated using eFEM. To generate a mesh, simply type
 
     generated_mesh = squareMesh(rect,N,order)
 
-for normal meshes or 
+for normal meshes (meshes to be used on scalar PDEs) or 
 
     generated_mesh = squareMeshFluid(rect,N)
 
